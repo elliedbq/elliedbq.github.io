@@ -2398,12 +2398,112 @@ ul.menu li:first-child {
 	position: relative;
 	padding: 0 0 0 1.25em;
 	flex: none;
+	font-size: 1.25em;
+	line-height: 1.35em;
 }
 
 #banner ul.dash-list li::before {
 	content: "-";
 	position: absolute;
 	left: 0;
+}
+
+#banner .jack-gallery {
+	margin: 0 0 1.5em;
+	container-type: inline-size;
+}
+
+#banner .jack-gallery__stage {
+	position: relative;
+	width: fit-content;
+	max-width: 75%;
+	margin: 0 auto;
+}
+
+#banner .jack-gallery__image {
+	display: block;
+	width: auto;
+	max-width: 100%;
+	max-height: 70vh;
+	object-fit: contain;
+	border-radius: 6px;
+}
+
+#banner .jack-gallery [hidden] {
+	display: none !important;
+}
+
+#banner .jack-gallery__placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: min(75vw, 32em);
+	max-width: 100%;
+	min-height: 20em;
+	box-sizing: border-box;
+	padding: 1.5em;
+	border: 1px dashed #aaa;
+	color: #666;
+	text-align: center;
+}
+
+#banner .jack-gallery__arrow {
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 7em;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	cursor: pointer;
+	transition: opacity 0.2s ease;
+}
+
+#banner .jack-gallery__arrow-icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.5em;
+	height: 2.5em;
+	border-radius: 50%;
+	background: rgba(0, 0, 0, 0.6);
+	color: #fff;
+	transition: background-color 0.2s ease;
+}
+
+#banner .jack-gallery__arrow:hover .jack-gallery__arrow-icon {
+	background: rgba(0, 0, 0, 0.85);
+}
+
+#banner .jack-gallery__arrow--previous {
+	left: -7em;
+	justify-content: flex-end;
+	padding-right: max(0px, calc((100cqi - 100%) / 4 - 1.25em));
+}
+
+#banner .jack-gallery__arrow--next {
+	right: -7em;
+	justify-content: flex-start;
+	padding-left: max(0px, calc((100cqi - 100%) / 4 - 1.25em));
+}
+
+#banner .jack-gallery__caption {
+	min-height: 1.35em;
+	margin: 0.75em 0 0;
+	text-align: center;
+}
+
+@media (hover: hover) {
+	#banner .jack-gallery__arrow {
+		opacity: 0;
+	}
+
+	#banner .jack-gallery:hover .jack-gallery__arrow {
+		opacity: 1;
+	}
 }
 
 /* Custom banner button styles */
