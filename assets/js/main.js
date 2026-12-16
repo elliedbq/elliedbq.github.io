@@ -31,4 +31,18 @@
 			speed: 300
 		});
 
+	// Tile filters.
+		$('.tile-filters').on('click', '.tile-filter', function() {
+			var $filter = $(this),
+				category = $filter.attr('data-filter');
+
+			$('.tile-filter').removeClass('is-active').attr('aria-pressed', 'false');
+			$filter.addClass('is-active').attr('aria-pressed', 'true');
+
+			$('.tile').each(function() {
+				var matches = category === 'all' || $(this).attr('data-category') === category;
+				this.hidden = !matches;
+			});
+		});
+
 })(jQuery);

@@ -37,7 +37,8 @@
 						<h3>Mechanical Engineering @ <a href="https://www.olin.edu/"><u>Olin College</u></a></h3>
 						<p>-----</p>
 						<p class="intro-text">I'm a mechanical engineering student
-							interested in robotics and sustainability. 
+							interested in robotics and sustainability. In my freetime,
+							I like to go hiking, play pickleball, and play basketball.
 							Below are some projects
 							and ways to connect!
 						</p>
@@ -74,8 +75,13 @@
 		<!-- Features -->
 		<div id="features-wrapper">
 			<div class="container">
+				<div class="tile-filters" role="group" aria-label="Filter tiles">
+					<button type="button" class="tile-filter is-active" data-filter="all" aria-pressed="true">All</button>
+					<button type="button" class="tile-filter" data-filter="projects" aria-pressed="false">Projects</button>
+					<button type="button" class="tile-filter" data-filter="experiences" aria-pressed="false">Experiences</button>
+				</div>
 				<div class="row">
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="experiences">
 						<!-- Box -->
 						<a href="projects/water/index.html" class="box feature link-wrapper">
 							<div class="image featured"><img src="projects/water/change_water.png" style="height: 100%"/></div>
@@ -89,7 +95,7 @@
 					</div>
 
 
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="projects">
 						<!-- Box -->
 						<a href="projects/snake/index.html" class="box feature link-wrapper">
 							<div class="image featured"><img src="images/snake.jpeg" alt="" /></div>
@@ -103,7 +109,7 @@
 					</div>
 
 
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="projects">
 						<!-- Box -->
 						<a href="projects/shop/index.html" class="box feature link-wrapper">
 							<div class="image featured"><img src="projects/shop/me.jpeg" alt="" /></div>
@@ -116,8 +122,20 @@
 						</a>
 					</div>
 
+					<div class="col-4 col-12-medium tile" data-category="experiences">
+						<!-- Box -->
+						<a href="projects/baja/index.html" class="box feature link-wrapper">
+							<div class="image featured"><img src="images/baja.jpg" alt="" /></div>
+							<div class="inner">
+								<header>
+									<h2>Olin Baja SAE</h2>
+									<p>Chassis Lead</p>
+								</header>
+							</div>
+						</a>
+					</div>
 
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="projects">
 						<!-- Box -->
 						<a href="projects/inverted-pendulum/index.html" class="box feature link-wrapper">
 							<div class="image featured"><img src="images/rocky.gif" alt="" /></div>
@@ -132,7 +150,7 @@
 
 
 
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="projects">
 						<!-- Box -->
 						<a href="projects/math/index.html" class="box feature link-wrapper">
 							<div class="image featured"><img src="projects/math/full_lorenz.gif" style="object-position: bottom;" alt="" /></div>
@@ -146,21 +164,35 @@
 					</div>
 
 
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="projects">
 						<!-- Box -->
-						<a href="projects/baja/index.html" class="box feature link-wrapper">
-							<div class="image featured"><img src="images/baja.jpg" alt="" /></div>
+						<a href="projects/particle_filter/index.html" class="box feature link-wrapper">
+							<div class="image featured"><img src="projects/particle_filter/particle_filter.gif" style="object-position: bottom;" alt="" /></div>
 							<div class="inner">
 								<header>
-									<h2>Olin Baja SAE</h2>
-									<p>Chassis Lead</p>
+									<h2>Particle Filter</h2>
+									<p>Robot Localization Algorithm</p>
+								</header>
+							</div>
+						</a>
+					</div>
+
+					
+					<div class="col-4 col-12-medium tile" data-category="projects">
+						<!-- Box -->
+						<a href="projects/galileo/index.html" class="box feature link-wrapper">
+							<div class="image featured"><img src="images/galileo.jpg" alt="" /></div>
+							<div class="inner">
+								<header>
+									<h2>Galileo Thermometer</h2>
+									<p>Thermodynamics</p>
 								</header>
 							</div>
 						</a>
 					</div>
 
 
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="experiences">
 						<!-- Box -->
 						<a href="projects/kayak/index.html" class="box feature link-wrapper">
 							<div class="image featured"><img src="images/kayak.png" alt="" /></div>
@@ -175,7 +207,7 @@
 
 
 
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="projects">
 						<!-- Box -->
 						<a href="projects/scanner/index.html" class="box feature link-wrapper">
 							<div class="image featured"><img src="images/scanner.jpeg" alt="" /></div>
@@ -189,25 +221,7 @@
 					</div>
 
 
-
-
-					<div class="col-4 col-12-medium">
-						<!-- Box -->
-						<a href="projects/galileo/index.html" class="box feature link-wrapper">
-							<div class="image featured"><img src="images/galileo.jpg" alt="" /></div>
-							<div class="inner">
-								<header>
-									<h2>Galileo Thermometer</h2>
-									<p>Thermodynamics</p>
-								</header>
-							</div>
-						</a>
-					</div>
-
-
-
-
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="projects">
 						<!-- Box -->
 						<a href="projects/drive/index.html" class="box feature link-wrapper">
 							<div class="image featured"><img src="images/drive.png" alt="" /></div>
@@ -223,7 +237,7 @@
 
 
 
-					<div class="col-4 col-12-medium">
+					<div class="col-4 col-12-medium tile" data-category="projects">
 						<!-- Box -->
 						<a href="projects/hopper/index.html" class="box feature link-wrapper">
 							<div class="image featured"><img src="images/hopper.png" alt="" /></div>

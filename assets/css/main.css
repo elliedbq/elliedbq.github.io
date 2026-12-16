@@ -2113,6 +2113,50 @@ ul.menu li:first-child {
 	padding: 3em 0 3em 0;
 }
 
+.tile-filters {
+	display: flex;
+	justify-content: flex-start;
+	gap: 0.75em;
+	margin-bottom: 2em;
+}
+
+.tile-filter {
+	appearance: none;
+	background: #fff;
+	border: 1px solid var(--accent-primary);
+	border-radius: 6px;
+	color: var(--accent-logo);
+	cursor: pointer;
+	font: inherit;
+	font-weight: 600;
+	line-height: 1.5;
+	padding: 0.5em 1.25em;
+	transition: transform 0.2s ease;
+}
+
+.tile-filter:hover {
+	background-color: #fff;
+	transform: translateY(-2px);
+}
+
+.tile-filter:focus-visible {
+	outline: 3px solid var(--accent-active);
+	outline-offset: 3px;
+}
+
+.tile-filter.is-active {
+	background: var(--accent-logo);
+	color: #fff;
+}
+
+.tile-filter.is-active:hover {
+	background-color: var(--accent-logo);
+}
+
+.tile[hidden] {
+	display: none !important;
+}
+
 #main-wrapper {
 	background: #fff;
 	box-shadow: 0px 3px 0px 0px rgba(0, 0, 0, 0.05);
