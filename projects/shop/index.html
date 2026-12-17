@@ -54,8 +54,17 @@
                     style="width: 75%; border-radius: 6px; margin: 0 auto; display: block;">
 
                 <br>
+
+                <p>Jump to a project:</p>
+                <ul class="dash-list">
+                    <li><a href="#c-clamp">C Clamp</a></li>
+                    <li><a href="#machinist-hammer">Machinist Hammer</a></li>
+                    <li><a href="#block-123">123 Block</a></li>
+                    <li><a href="#kant-twist-clamp">Kant-Twist Clamp</a></li>
+                    <li><a href='../jack/index.html'>Machinist Jack</a></li>
+                </ul>
                 
-                <!-- <h4>C Clamp</h4>
+                <h4 id="c-clamp">C Clamp</h4>
                 <p>My first project was creating a c clamp. Using custom setups on the mill, I drilled a large hole in a square 
                     stock of steel, and chamfered each of the edges. Then placed vertically, I drilled and tapped the hole for 
                     the clamping 
@@ -73,9 +82,9 @@
                     the pad stayed flat, the bearing would ensure that the pad could stay still as I twist the bolt to close the 
                     clamp, and the cone thing allowed me to do the final step, hammer the bolt on a ball thing so that the entire
                     assembly would stay in place. 
-                </p> -->
+                </p>
 
-                <h4>Machinist Hammer</h4>
+                <h4 id="machinist-hammer">Machinist Hammer</h4>
                 
                 <p>
                     Hammer head: turn to size, bore taper for mylon face insert, use mill to drill and tap hole for hammer handle.
@@ -88,19 +97,74 @@
 <br><br>
                     Assembly: screw on face inserts to hammer head, screw hammer head onto handle.
                 </p>
-                <img src="hammer.jpeg" 
-                    style="width: 75%; border-radius: 6px; margin: 0 auto; display: block;">
 
+
+                <figure>
+                    <img src="hammersetup.JPG" alt="Setup with tailstock offset to turn down into a taper."
+                        style="width: 75%; border-radius: 6px; margin: 0 auto; display: block;">
+                    <figcaption class="jack-gallery__caption">Setup with tailstock offset to turn down into a taper.</figcaption>
+                </figure>
+
+                <br>
+                <p>In this project, I got a lot more comfortable using the lathe. I learned how to use the compound 
+                to make an inner taper for the rubber inserts and how to use a tailstock offset to create a taper
+                on the hangle. This was also my first time cutting threads, in this case, 
+                for the steel insert to make the head of 
+                the hammer heavier. I got a lot better at timing when to start thread cutting and where to start
+                thread cutting. </p>
+
+                <figure>
+                    <img src="hammer.jpeg" alt="Completed Hammer"
+                        style="width: 75%; border-radius: 6px; margin: 0 auto; display: block;">
+                    <figcaption class="jack-gallery__caption">Completed hammer.</figcaption>
+                </figure>
                 <br>
                 <br>
 
-                <h4>123 Block</h4>
+                <h4 id="block-123">123 Block</h4>
                 
                 <p>Facing and squaring with manual mill. Drill and tap holes. Annealed in oven. Precisioned ground using surface grinder.
                 </p>
                 <img src="block.jpeg" 
                     style="width: 75%; border-radius: 6px; margin: 0 auto; display: block;">
+                    <br>
+                <p>This was my first mill project. I learned how to face and square a block. I made a lot of mistakes, 
+                    but it was all part of the process. In my facing, I was not doing the math right so one of the faces 
+                    got cut down to 0.988 inches instead of the specified 1 inch plus a few thou to br precision ground off. 
+                    I also made a big mistake when I was using the endmill to square off the side. I started way too far in, 
+                    resulting in a divot in the block because it was so deep the endmill couldn't make a nice pass and if I continued 
+                    the block would be undersized. I did not want to make another side of the block too small so I just started from 
+                    the edge of the divot and made it the correct length. 
+                </p>
+                
 
+                    <br>
+                <h4 id="kant-twist-clamp">Kant-Twist Clamp</h4>
+                <p>I learned how to use a collet stop to make all the spacers. I also learned about 
+                    tolerancing, because each spacer had to be the same size and also match the 
+                    height of the clamp heads so that it would all fit together without slack. 
+                    I also learned basic operations with a water jet and Hurco 3 axis CNC.
+                    I used a water jet to cut out the side pieces and then the mill with a dro program
+                    to drill out critical holes and hole mounts for the jig we used in the Hurco to 
+                    finish off the sides. 
+                </p>
+
+                <figure class="jack-gallery" data-gallery="clamp">
+                    <div class="jack-gallery__stage">
+                        <img class="jack-gallery__image" src="clamp.JPG"
+                            alt="Kant-Twist clamp, fully assembled">
+                        <button class="jack-gallery__arrow jack-gallery__arrow--previous" type="button"
+                            aria-label="Previous photo"><span class="jack-gallery__arrow-icon"
+                                aria-hidden="true">&#10094;</span></button>
+                        <button class="jack-gallery__arrow jack-gallery__arrow--next" type="button"
+                            aria-label="Next photo"><span class="jack-gallery__arrow-icon"
+                                aria-hidden="true">&#10095;</span></button>
+                        <div class="jack-gallery__placeholder" hidden>
+                            Add setup photos in the <code>setups</code> slide list below.
+                        </div>
+                    </div>
+                    <figcaption class="jack-gallery__caption" aria-live="polite">Machinist's jack, fully assembled</figcaption>
+                </figure>
               
                 <br>
                 <br>
@@ -114,6 +178,7 @@
                             More Projects </a>
                     </div>
                 </div>
+                
 
             </div>
         </div>
@@ -151,6 +216,82 @@
     <script src="assets/js/util.js"></script>
     <script src="assets/js/main.js"></script>
 
+    <script>
+        (function() {
+            var gallerySlides = {
+                clamp: [
+                    {
+                        src: 'clamp.JPG',
+                        alt: 'Kant-Twist clamp, fully assembled',
+                        caption: "Fully assembled clamp"
+                    },
+                    {
+                        src: 'clampass1.JPG',
+                        alt: 'Kant-Twist clamp assembly, view 1',
+                        caption: 'Assembly picture 1'
+                    },
+                    {
+                        src: 'clampass2.JPG',
+                        alt: 'Kant-Twist clamp assembly, view 2',
+                        caption: 'Assembly picture 2'
+                    },
+                    {
+                        src: 'clampass3.JPG',
+                        alt: 'Kant-Twist clamp assembly, view 3',
+                        caption: 'Assembly picture 3'
+                    },
+                    {
+                        src: 'clampside.JPG',
+                        alt: 'Kant-Twist clamp side view',
+                        caption: 'Completely assembled, orthogonal view.'
+                    },
+                ],
+            };
+
+            document.querySelectorAll('.jack-gallery[data-gallery]').forEach(function(gallery) {
+                var slides = gallerySlides[gallery.dataset.gallery];
+                if (!slides) {
+                    throw new Error('No slide list found for gallery "' + gallery.dataset.gallery + '".');
+                }
+
+                var image = gallery.querySelector('.jack-gallery__image');
+                var caption = gallery.querySelector('.jack-gallery__caption');
+                var previous = gallery.querySelector('.jack-gallery__arrow--previous');
+                var next = gallery.querySelector('.jack-gallery__arrow--next');
+                var placeholder = gallery.querySelector('.jack-gallery__placeholder');
+
+                if (slides.length === 0) {
+                    image.hidden = true;
+                    previous.hidden = true;
+                    next.hidden = true;
+                    placeholder.hidden = false;
+                    return;
+                }
+
+                placeholder.hidden = true;
+                image.hidden = false;
+                previous.hidden = false;
+                next.hidden = false;
+
+                var activeSlide = 0;
+                function showSlide(index) {
+                    activeSlide = (index + slides.length) % slides.length;
+                    image.src = slides[activeSlide].src;
+                    image.alt = slides[activeSlide].alt;
+                    caption.textContent = slides[activeSlide].caption;
+                }
+
+                previous.addEventListener('click', function() {
+                    showSlide(activeSlide - 1);
+                });
+                next.addEventListener('click', function() {
+                    showSlide(activeSlide + 1);
+                });
+                showSlide(activeSlide);
+            });
+        })();
+    </script>
+    
 </body>
 
 </html>
